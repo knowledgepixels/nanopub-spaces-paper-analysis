@@ -18,9 +18,8 @@ Supplemental material for the paper on Spaces, a model for community structures 
 
 ## Data
 
-- **`analysis/data/2026-12-15/`**: the snapshot behind the numbers of Section 6. `analysis-report.md` and `layers-report.md` list every number, `instances-0936/` holds the comparison of four instances, and `experiment/` holds the export of that day.
-- **`analysis/data/2026-12-14/experiment/`**: the input of the replay experiment and its results. `results/README.md` describes all runs, and the numbers in the paper are those of `results/merged-a13c28f/`.
-- **`analysis/data/2026-12-15/experiment/results/v1.33.1/`**: a further run of the replay experiment against Nanopub Query 1.33.1, with two more kinds of generated records.
+- **`analysis/data/2026-12-17/`**: the snapshot behind the numbers of Section 6, taken from an instance that runs Nanopub Query 1.33.1. `analysis-report.md` and `layers-report.md` list every number, `instances-1551/` holds the comparison of the instances, and `experiment/` holds the input of the replay experiment and its results. `experiment/results/README.md` describes all runs.
+- **`analysis/data/2026-12-15/`** and **`analysis/data/2026-12-14/experiment/`**: an earlier snapshot and earlier runs of the replay experiment under versions 1.31.1 and 1.31.2, which the supplement refers to for two defects that were found and fixed. The reports in these folders were written by the scripts as they were at that time.
 
 The replay harness itself, `ResolverReplayExperimentTest`, is part of the Nanopub Query source code.
 
@@ -29,9 +28,9 @@ The replay harness itself, `ResolverReplayExperimentTest`, is part of the Nanopu
 The scripts need Python 3 and read public endpoints only. The state of the live network keeps changing, so the numbers of the paper are reproduced from the stored snapshot:
 
 ```
-python3 analysis/analyze_snapshot.py analysis/data/2026-12-15
-python3 analysis/analyze_layers.py analysis/data/2026-12-15
-python3 analysis/make_growth_figure.py analysis/data/2026-12-15
+python3 analysis/analyze_snapshot.py analysis/data/2026-12-17
+python3 analysis/analyze_layers.py analysis/data/2026-12-17
+python3 analysis/make_growth_figure.py analysis/data/2026-12-17
 ```
 
 For current values, take a new snapshot first:
